@@ -1,0 +1,155 @@
+{
+  "schema": "irovion.video_template.v1",
+  "inspired_by": "OpenMontage scene-JSON storyboard pattern",
+  "format": "data_calculation",
+  "format_label": "Cálculo con datos verificables",
+  "format_justification": "Selected 'data_calculation' (Cálculo con datos verificables) with aggregate signal score 17 across 4 references (matching refs: ['¿Cuánto tardarías en llegar a Marte en auto? 🚗🔴', '¿Cuánto tardaría un vampiro en beberse tu sangre?', 'El MEJOR NICHO para MONETIZAR en YouTube en 2027 (sin mostrar tu cara)']).",
+  "aggregate_format_scores": {
+    "data_calculation": 17,
+    "comparison": 1,
+    "ranking": 0,
+    "second_person_story": 1,
+    "myth_vs_data": 12
+  },
+  "hook_window_sec": 2.0,
+  "target_duration_sec": 46.0,
+  "cut_rhythm": {
+    "target_words_per_sec": 2.5,
+    "visual_change_every_sec": 3.5,
+    "beat_count": 6
+  },
+  "brand": {
+    "name": "Flujo Silencioso v3",
+    "palette": {
+      "bg_dark": "#0D261F",
+      "surface_dark": "#14352B",
+      "card_dark": "#1E4438",
+      "ivory": "#F7F5EE",
+      "lime_on_dark_only": "#B8E62E",
+      "emerald_on_ivory": "#145A45"
+    },
+    "fonts": {
+      "display": "Plus Jakarta Sans",
+      "mono": "IBM Plex Mono"
+    },
+    "loudness_lufs": -16.0
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "role": "hook",
+      "target_sec": 4.0,
+      "on_screen_text_rule": "Pregunta concreta en <= 12 palabras; visible en los primeros 2 s",
+      "visual_archetype": "kinetic_question"
+    },
+    {
+      "id": "data_a",
+      "role": "base_data",
+      "target_sec": 8.0,
+      "on_screen_text_rule": "Dato 1 verificado con unidad grande y etiqueta de fuente",
+      "visual_archetype": "metric_card"
+    },
+    {
+      "id": "data_b",
+      "role": "rate_data",
+      "target_sec": 8.5,
+      "on_screen_text_rule": "Dato 2 (tasa/ritmo) + conversión explícita de unidad",
+      "visual_archetype": "formula_flow"
+    },
+    {
+      "id": "result",
+      "role": "calculation_result",
+      "target_sec": 8.5,
+      "on_screen_text_rule": "Resultado central animado + barra de progreso / escala",
+      "visual_archetype": "hero_counter"
+    },
+    {
+      "id": "complication",
+      "role": "complication_range",
+      "target_sec": 9.5,
+      "on_screen_text_rule": "Rango real (mínimo vs. máximo) + badge explícito SUPUESTO",
+      "visual_archetype": "range_bars"
+    },
+    {
+      "id": "twist_close",
+      "role": "twist_and_close",
+      "target_sec": 7.5,
+      "on_screen_text_rule": "Giro de escala memorable + cierre sobrio Irovion AI",
+      "visual_archetype": "twist_card"
+    }
+  ],
+  "references_analyzed": [
+    {
+      "url": "https://www.youtube.com/watch?v=AKehU1_amE8",
+      "id": "AKehU1_amE8",
+      "title": "¿Cuánto tardarías en llegar a Marte en auto? 🚗🔴",
+      "duration_sec": 12,
+      "word_count": 16,
+      "words_per_sec": 1.33,
+      "detected_format": "data_calculation",
+      "format_scores": {
+        "data_calculation": 6,
+        "comparison": 1,
+        "ranking": 0,
+        "second_person_story": 0,
+        "myth_vs_data": 0
+      },
+      "hook_excerpt": "¿Cuánto tardarías en llegar a Marte en auto? 257 años. Mejor vamos en cohete,",
+      "ingest_method": "yt-dlp:default"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=FmfvPk8mBkg",
+      "id": "FmfvPk8mBkg",
+      "title": "¿Cuánto tardaría un vampiro en beberse tu sangre?",
+      "duration_sec": 157,
+      "word_count": 472,
+      "words_per_sec": 3.01,
+      "detected_format": "data_calculation",
+      "format_scores": {
+        "data_calculation": 6,
+        "comparison": 0,
+        "ranking": 0,
+        "second_person_story": 0,
+        "myth_vs_data": 0
+      },
+      "hook_excerpt": "hay preguntas existenciales que nos acompañan toda la vida sin que obtengamos en algún",
+      "ingest_method": "yt-dlp:default"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=lykQqBb253A",
+      "id": "lykQqBb253A",
+      "title": "El MEJOR NICHO para MONETIZAR en YouTube en 2027 (sin mostrar tu cara)",
+      "duration_sec": 640,
+      "word_count": 2000,
+      "words_per_sec": 3.12,
+      "detected_format": "data_calculation",
+      "format_scores": {
+        "data_calculation": 4,
+        "comparison": 0,
+        "ranking": 0,
+        "second_person_story": 1,
+        "myth_vs_data": 0
+      },
+      "hook_excerpt": "Cloth se ha vuelto completamente loco. Esto que estás viendo ahora mismo no lo",
+      "ingest_method": "yt-dlp:default"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=2BABZ6kVXu4",
+      "id": "2BABZ6kVXu4",
+      "title": "Mitos que Pensabas Falsos ¡Pero son Reales !😱#curiosidades #misteriosdelmundo #SabíasQue #viral",
+      "duration_sec": 155,
+      "word_count": 392,
+      "words_per_sec": 2.53,
+      "detected_format": "myth_vs_data",
+      "format_scores": {
+        "data_calculation": 1,
+        "comparison": 0,
+        "ranking": 0,
+        "second_person_story": 0,
+        "myth_vs_data": 12
+      },
+      "hook_excerpt": "¿Alguna vez has escuchado algo tan loco? ¿Qué piensas, esto no puede ser [música]",
+      "ingest_method": "yt-dlp:default"
+    }
+  ]
+}

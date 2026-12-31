@@ -1,0 +1,131 @@
+{
+  "slug": "orinoco-lago-maracaibo",
+  "title": "Curiosidades de Venezuela · ¿Cuánto tardaría el Orinoco en llenar el lago de Maracaibo?",
+  "format": "data_calculation",
+  "sources": [
+    {
+      "label": "Wikipedia: Lake Maracaibo (water volume 280 km³)",
+      "url": "https://en.wikipedia.org/wiki/Lake_Maracaibo"
+    },
+    {
+      "label": "Wikipedia: Orinoco River (1983-2020 discharge: avg 39,000, min 8,000, max 85,000 m³/s)",
+      "url": "https://en.wikipedia.org/wiki/Orinoco_River"
+    }
+  ],
+  "assumptions": [
+    "Experimento hipotético: el lago comienza vacío y se desvía todo el caudal del Orinoco hacia él.",
+    "Caudal constante sin evaporación ni salidas de agua; en la realidad el Orinoco no desemboca en el lago."
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "role": "hook",
+      "visual_archetype": "kinetic_question",
+      "narration": "Si vaciamos el lago de Maracaibo y lo llenamos solo con el río Orinoco, ¿cuánto tardaría?",
+      "visual": {
+        "headline": "¿Cuánto tardaría el Orinoco en llenar el lago de Maracaibo?",
+        "subline": "Una cuenta real con dos gigantes de Venezuela.",
+        "badge": "EXPERIMENTO CON DATOS"
+      }
+    },
+    {
+      "id": "data_a",
+      "role": "base_data",
+      "visual_archetype": "metric_card",
+      "narration": "El lago de Maracaibo guarda doscientos ochenta kilómetros cúbicos de agua. Son doscientos ochenta mil millones de metros cúbicos.",
+      "visual": {
+        "kicker": "PASO 1 · VOLUMEN DEL LAGO",
+        "big_number": "280",
+        "unit": "km³",
+        "subline": "Equivale a 280.000.000.000 de metros cúbicos de agua.",
+        "svg_label": "280 km³ · LAGO DE MARACAIBO",
+        "source_label": "Wikipedia · Lake Maracaibo"
+      }
+    },
+    {
+      "id": "data_b",
+      "role": "rate_data",
+      "visual_archetype": "formula_flow",
+      "narration": "El Orinoco descarga en promedio treinta y nueve mil metros cúbicos por segundo. En un solo día mueve tres coma treinta y siete kilómetros cúbicos.",
+      "visual": {
+        "kicker": "PASO 2 · CAUDAL DEL ORINOCO",
+        "big_number": "39.000",
+        "unit": "m³/s",
+        "steps": [
+          {
+            "label": "Período medido",
+            "value": "1983 – 2020"
+          },
+          {
+            "label": "Segundos por día",
+            "value": "86.400 s"
+          },
+          {
+            "label": "Volumen diario",
+            "value": "3,37 km³/día"
+          }
+        ],
+        "subline": "Promedio anual hasta el delta.",
+        "source_label": "Wikipedia · Orinoco River"
+      }
+    },
+    {
+      "id": "result",
+      "role": "calculation_result",
+      "visual_archetype": "hero_counter",
+      "narration": "Al dividir doscientos ochenta entre tres coma treinta y siete, la cuenta da ochenta y tres días. Menos de tres meses.",
+      "visual": {
+        "kicker": "PASO 3 · RESULTADO",
+        "big_number": "83",
+        "unit": "días",
+        "formula": "280 km³ ÷ 3,37 km³/día ≈ 83,1 días",
+        "subline": "Menos de tres meses a caudal promedio.",
+        "source_label": "Cálculo directo sobre datos públicos"
+      }
+    },
+    {
+      "id": "complication",
+      "role": "complication_range",
+      "visual_archetype": "range_bars",
+      "narration": "Pero el río cambia con la lluvia. Con su máximo de ochenta y cinco mil, serían treinta y ocho días. Con su mínimo de ocho mil, cuatrocientos cinco días. Esto es un supuesto sin evaporación.",
+      "visual": {
+        "kicker": "PASO 4 · RANGO REAL Y LÍMITES",
+        "badge": "SUPUESTO · SIN EVAPORACIÓN NI SALIDAS",
+        "headline": "El tiempo cambia más de diez veces",
+        "bars": [
+          {
+            "label": "Caudal máximo (85.000 m³/s)",
+            "value": "38 días",
+            "pct": 18,
+            "highlight": false
+          },
+          {
+            "label": "Caudal promedio (39.000 m³/s)",
+            "value": "83 días",
+            "pct": 34,
+            "highlight": true
+          },
+          {
+            "label": "Caudal mínimo (8.000 m³/s)",
+            "value": "405 días",
+            "pct": 100,
+            "highlight": false
+          }
+        ],
+        "subline": "Supuesto hipotético: lago vacío y desvío total del caudal.",
+        "source_label": "Wikipedia · Orinoco River (1983–2020)"
+      }
+    },
+    {
+      "id": "twist_close",
+      "role": "twist_and_close",
+      "visual_archetype": "twist_card",
+      "narration": "El lago más grande de Sudamérica cabe en el agua que el Orinoco lleva al mar en menos de tres meses. Cuando ordenas los datos, la escala cambia.",
+      "visual": {
+        "kicker": "EL GIRO DE ESCALA",
+        "headline": "El lago más grande de Sudamérica cabe en menos de 3 meses del Orinoco.",
+        "subline": "Cuando ordenas los datos, la escala cambia."
+      }
+    }
+  ]
+}
