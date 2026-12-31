@@ -13,6 +13,7 @@ from .notion_queue import push_to_notion_queue
 from .originality import check_originality
 from .render_hf import build_hyperframes_project, render_with_hyperframes
 from .scriptgen import load_or_generate_script
+from .subtitles import align_script_subtitles
 from .voice import generate_episode_voice
 
 
@@ -89,7 +90,8 @@ def cmd_run(args: argparse.Namespace) -> int:
 
     # 6. FFmpeg assembly (karaoke .ass + two-pass -16 LUFS + H.264/AAC)
     print("[6/6] Assembling final MP4 (karaoke .ass + -16 LUFS loudnorm)...")
-    ass_path = build_karaoke_ass(timings["words"], work_dir / f"{slug}.ass")
+    subtitle_words = align_script_subtitles(script, timings)
+    ass_path = build_karaoke_ass(subtitle_words, work_dir / f"{slug}.ass")
     out_mp4 = root / "out" / f"{slug}.mp4"
     qa = assemble_final_video(
         silent_video=silent_mp4,

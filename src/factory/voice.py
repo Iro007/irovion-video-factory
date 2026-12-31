@@ -15,6 +15,8 @@ import numpy as np
 import soundfile as sf
 from faster_whisper import WhisperModel
 
+from .subtitles import align_scene
+
 SR = 48000
 SCENE_GAP_SEC = 0.14
 
@@ -214,7 +216,7 @@ def generate_episode_voice(
         # Word-level timestamps via faster-whisper on the trimmed scene WAV
         pcm = _load_pcm_16k(scene_wav)
         segs, _ = whisper.transcribe(pcm, language="es", word_timestamps=True)
-        scene_words: list[dict[str, Any]] = []
+        whisper_words: list[dict[str, Any]] = []
         for seg in segs:
             for w in seg.words or []:
                 token = w.word.strip()
@@ -222,11 +224,14 @@ def generate_episode_voice(
                     continue
                 ws = round(cursor + float(w.start), 3)
                 we = round(cursor + float(w.end), 3)
-                entry = {"text": token, "start": ws, "end": max(we, ws + 0.06), "scene_id": scene["id"]}
-                scene_words.append(entry)
-                all_words.append(entry)
+                whisper_words.append(
+                    {"text": token, "start": ws, "end": max(we, ws + 0.06), "scene_id": scene["id"]}
+                )
 
         scene_end = round(cursor + dur, 3)
+        # The script is the only source of subtitle text; Whisper supplies timing.
+        scene_words = align_scene(text, whisper_words, scene["id"], cursor, scene_end)
+        all_words.extend(scene_words)
         scenes_out.append(
             {
                 "id": scene["id"],
@@ -238,6 +243,7 @@ def generate_episode_voice(
                 "audio_wav": str(scene_wav),
                 "cache_hash": h,
                 "words": scene_words,
+                "whisper_words": whisper_words,
             }
         )
         concat_parts.append(scene_wav)

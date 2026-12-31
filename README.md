@@ -10,6 +10,12 @@ Programmatic vertical video factory (`1080x1920`, `30 fps`, H.264/AAC, `-16 LUFS
 4. **Voice-First TTS (`src/factory/voice.py`)** — Synthesizes voice **before** rendering visuals, cached by SHA-256 of `(engine, voice, rate, text)` in `cache/tts/`. Supports `edge-tts` (`es-VE-SebastianNeural`, default) and local `kokoro-onnx` (`em_alex`, `ef_dora`, `em_santa`). Tightens dead silences with `auto-editor`, measures exact per-scene durations via `ffprobe`, and extracts word-level timestamps with `faster-whisper` (using FFmpeg 16 kHz PCM decoding to avoid PyAV v17 `metadata_errors` incompatibility).
 5. **HTML + GSAP Scene Rendering (`src/factory/render_hf.py`)** — Generates a self-contained **HyperFrames** (`v0.10.84`) portrait composition using local **Plus Jakarta Sans** & **IBM Plex Mono** fonts and **Flujo Silencioso v3** tokens (`#0D261F`, `#14352B`, `#1E4438`, `#F7F5EE`, `#B8E62E` on dark only, `#145A45` on ivory). Timed strictly to measured voice durations. Remotion (`/workspace/irovion-radar-studio`) remains available as an alternative renderer.
 6. **FFmpeg Finishing (`src/factory/assemble.py`)** — Builds karaoke-style `.ass` subtitles (`\kf` word highlight), runs two-pass `loudnorm=I=-16:TP=-1.5:LRA=11` to `-16 LUFS`, burns in subtitles, encodes H.264/AAC `1080x1920@30fps`, and verifies output with `ffprobe` + integrated LUFS measurement.
+Subtitle text is derived exclusively from each scene's `narration` in the script (`src/factory/subtitles.py`). Faster-whisper supplies only timing. Script and recognized words are normalized, numeric tokens are expanded into Spanish words, and a global sequence alignment maps script tokens to timestamps. Unmatched spans are interpolated. Written script numbers are displayed as Spanish-formatted digits derived from the script itself (or preserve the original wording with `numeric_digits=False`). Each number and its unit form an indivisible subtitle chunk, and consecutive subtitle events do not overlap. Run the regression tests with:
+
+```bash
+PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -v
+```
+
 7. **Notion Approval Queue (`src/factory/notion_queue.py`)** — Pushes episodes to `Cola de videos Irovion` via `NOTION_TOKEN` + `NOTION_VIDEO_QUEUE_DB_ID` (or writes a JSON payload to `out/<slug>_notion_payload.json` when no token is configured). **Hard guardrail**: only `Plantilla`, `Guion`, and `Render` can be set automatically; `Aprobado` and `Publicado` are strictly manual by Ignacio.
 
 ## Installation
