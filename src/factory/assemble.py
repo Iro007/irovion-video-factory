@@ -186,7 +186,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Karaoke,Plus Jakarta Sans,54,&H002EE6B8,&H00EEF5F7,&H221F260D,&H221F260D,-1,0,0,0,100,100,0,0,3,18,0,2,72,72,210,1
+Style: Karaoke,Plus Jakarta Sans,54,&H002EE6B8,&H00EEF5F7,&H001F260D,&H001F260D,-1,0,0,0,100,100,0,0,3,18,0,2,84,140,580,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

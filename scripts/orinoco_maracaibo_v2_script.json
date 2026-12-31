@@ -1,0 +1,125 @@
+{
+  "slug": "orinoco-lago-maracaibo_v2",
+  "title": "Curiosidades de Venezuela · ¿Cuánto tardaría el Orinoco en llenar el lago de Maracaibo? (v2)",
+  "format": "data_calculation",
+  "map_asset": "assets/maps/venezuela_orinoco_maracaibo.json",
+  "closing_lockup": "/workspace/demo-facturas-studio/public/captures/lockup-v3-dark-transparent.png",
+  "sources": [
+    {
+      "label": "Wikipedia: Lake Maracaibo (largest lake in Venezuela, 13,210 km², water volume 280 km³)",
+      "url": "https://en.wikipedia.org/wiki/Lake_Maracaibo"
+    },
+    {
+      "label": "Wikipedia: Orinoco River (1983-2020 discharge: avg 39,000, min 8,000, max 85,000 m³/s)",
+      "url": "https://en.wikipedia.org/wiki/Orinoco_River"
+    },
+    {
+      "label": "Natural Earth Public Domain Vector Data (admin-0, rivers, lakes)",
+      "url": "https://www.naturalearthdata.com/"
+    }
+  ],
+  "assumptions": [
+    "Estimación con supuesto: el lago comienza vacío y se desvía todo el caudal del Orinoco hacia él.",
+    "Caudal constante sin evaporación ni salidas de agua; en la realidad el Orinoco no desemboca en el lago."
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "role": "hook",
+      "visual_archetype": "map_hook",
+      "narration": "Si vaciamos el lago de Maracaibo y lo llenamos solo con el río Orinoco, ¿cuánto tardaría?",
+      "visual": {
+        "headline": "¿Cuánto tardaría el Orinoco en llenar el lago?",
+        "source_label": "Mapa: Natural Earth (dominio público)"
+      }
+    },
+    {
+      "id": "data_a",
+      "role": "base_data",
+      "visual_archetype": "lake_volume_card",
+      "narration": "El lago de Maracaibo guarda doscientos ochenta kilómetros cúbicos de agua. Son doscientos ochenta mil millones de metros cúbicos.",
+      "visual": {
+        "kicker": "PASO 1 · VOLUMEN DEL LAGO",
+        "count_target": 280,
+        "unit": "km³",
+        "secondary_number": "280.000.000.000",
+        "secondary_unit": "m³ de agua",
+        "source_label": "Wikipedia · Lake Maracaibo (280 km³)"
+      }
+    },
+    {
+      "id": "data_b",
+      "role": "rate_data",
+      "visual_archetype": "orinoco_river_map",
+      "narration": "El Orinoco descarga en promedio treinta y nueve mil metros cúbicos por segundo. En un solo día mueve tres coma treinta y siete kilómetros cúbicos.",
+      "visual": {
+        "kicker": "PASO 2 · CAUDAL DEL ORINOCO",
+        "count_target": 39000,
+        "unit": "m³/s",
+        "daily_formula": "39.000 m³/s × 86.400 s = 3,37 km³/día",
+        "source_label": "Wikipedia · Orinoco River (1983–2020)"
+      }
+    },
+    {
+      "id": "result",
+      "role": "calculation_result",
+      "visual_archetype": "lake_fill_counter",
+      "narration": "Al dividir doscientos ochenta entre tres coma treinta y siete, la cuenta da ochenta y tres días. Menos de tres meses.",
+      "visual": {
+        "kicker": "PASO 3 · LLENADO DE LA CUENCA",
+        "count_target": 83,
+        "unit": "días",
+        "formula": "280 km³ ÷ 3,37 km³/día ≈ 83,1 días",
+        "subline": "Menos de tres meses a caudal promedio",
+        "source_label": "Cálculo directo · Lake Maracaibo / Orinoco"
+      }
+    },
+    {
+      "id": "complication",
+      "role": "complication_range",
+      "visual_archetype": "range_bars_assumption",
+      "narration": "Pero el río cambia con la lluvia. Con su máximo de ochenta y cinco mil, serían treinta y ocho días. Con su mínimo de ocho mil, cuatrocientos cinco días. Esto es un supuesto sin evaporación.",
+      "visual": {
+        "kicker": "PASO 4 · RANGO REAL POR LLUVIAS",
+        "assumption_band": "ESTIMACIÓN CON SUPUESTO",
+        "headline": "El tiempo cambia más de diez veces",
+        "bars": [
+          {
+            "label": "MÁXIMO (85.000 m³/s)",
+            "target": 38,
+            "suffix": " días",
+            "pct": 18,
+            "highlight": false
+          },
+          {
+            "label": "PROMEDIO (39.000 m³/s)",
+            "target": 83,
+            "suffix": " días",
+            "pct": 34,
+            "highlight": true
+          },
+          {
+            "label": "MÍNIMO (8.000 m³/s)",
+            "target": 405,
+            "suffix": " días",
+            "pct": 100,
+            "highlight": false
+          }
+        ],
+        "assumption_note": "Supuesto: lago vacío, desvío total, sin evaporación ni salidas.",
+        "source_label": "Wikipedia · Orinoco River (1983–2020)"
+      }
+    },
+    {
+      "id": "twist_close",
+      "role": "twist_and_close",
+      "visual_archetype": "twist_lockup_close",
+      "narration": "El lago más grande de Venezuela cabe en el agua que el Orinoco lleva al mar en menos de tres meses. Cuando ordenas los datos, la escala cambia.",
+      "visual": {
+        "headline": "El lago más grande de Venezuela cabe en menos de 3 meses del Orinoco.",
+        "handle": "@irovion.ai · Curiosidades de Venezuela",
+        "source_label": "Wikipedia · Lake Maracaibo (lago más grande de Venezuela, 13.210 km²)"
+      }
+    }
+  ]
+}
