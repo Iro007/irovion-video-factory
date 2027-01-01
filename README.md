@@ -79,3 +79,25 @@ export NOTION_VIDEO_QUEUE_DB_ID="<database-id>"
 ```
 
 When unset, the pipeline writes `out/<slug>_notion_payload.json` for manual or MCP sync.
+
+## Documentary pipeline (`docu/`)
+
+The Remotion documentary studio lives in [`docu/`](docu/). It is the approved Orinoco / Maracaibo v3 pipeline: ElevenLabs voice and original music, word timings, real ambience with ducking, a -16 LUFS master, and 9:16 plus 4:5 renders.
+
+Requirements: Node.js 20.19+ / 22.13+ / 24+, Python 3.11+ with Pillow, FFmpeg/ffprobe, and `ELEVENLABS_API_KEY`. Copy [`docu/.env.example`](docu/.env.example) and export the key; never commit it.
+
+```bash
+cd docu
+npm install
+pip install -r requirements.txt
+export ELEVENLABS_API_KEY=...   # from the environment, not git
+
+python3 scripts/gen_voice_and_music.py   # Juan TTS + instrumental score + timings JSON
+python3 scripts/build_satellite_maps.py  # Esri World Imagery + Natural Earth
+python3 scripts/prep_media.py            # grade B-roll, extract real ambience
+python3 scripts/mix_v3.py                # ducking mix, -16 LUFS, true peak <= -1 dBTP
+./scripts/render.sh                      # 1080x1920 and 1080x1350, H.264 30 fps, AAC 48 kHz, faststart
+python3 scripts/verify.py                # ffprobe + ebur128 + frame strip
+```
+
+Or `./run.sh` inside `docu/` after B-roll and the lockup PNG are in place. Full notes: [`docu/README.md`](docu/README.md), [`docu/MEDIA.md`](docu/MEDIA.md), [`docu/TEMPLATES.md`](docu/TEMPLATES.md), [`docu/CREDITS.md`](docu/CREDITS.md). Template equivalences with the HyperFrames archetypes (`map_hook`, `orinoco_river_map`, `lake_fill_counter`, and the rest) are linked from [`docs/TEMPLATES.md`](docs/TEMPLATES.md).

@@ -1,0 +1,34 @@
+{
+  "voice": "Juan",
+  "voiceId": "mxfnT7ZdnXVUiapCJnjq",
+  "modelId": "eleven_multilingual_v2",
+  "language": "es",
+  "gapMs": 180,
+  "tailPadSec": 0.8,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Si vaciamos el lago de Maracaibo y lo llenamos solo con el río Orinoco, ¿cuánto tardaría?"
+    },
+    {
+      "id": "lake_volume",
+      "text": "Es el lago más grande de Venezuela: trece mil quinientos doce kilómetros cuadrados y doscientos ochenta kilómetros cúbicos de agua. Son doscientos ochenta mil millones de metros cúbicos."
+    },
+    {
+      "id": "orinoco_flow",
+      "text": "Ahora mira el Orinoco. Descarga en promedio treinta y nueve mil metros cúbicos cada segundo: tres coma treinta y siete kilómetros cúbicos en un solo día."
+    },
+    {
+      "id": "lake_fill",
+      "text": "Si desviamos todo ese caudal hacia el lago vacío, doscientos ochenta entre tres coma treinta y siete da ochenta y tres días. Menos de tres meses."
+    },
+    {
+      "id": "rain_range",
+      "text": "Pero el río cambia con las lluvias. En su máximo de ochenta y cinco mil, serían treinta y ocho días. En su mínimo de ocho mil, cuatrocientos cinco días. Bajo el supuesto de caudal constante, sin evaporación ni salida al mar."
+    },
+    {
+      "id": "close",
+      "text": "El lago más grande de Venezuela cabe en menos de tres meses del Orinoco. Cuando ordenas los datos, la escala cambia."
+    }
+  ]
+}
