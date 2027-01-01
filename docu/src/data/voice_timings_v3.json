@@ -1,0 +1,1166 @@
+{
+ "voice": "ElevenLabs Juan (mxfnT7ZdnXVUiapCJnjq) eleven_multilingual_v2",
+ "totalDurationSec": 52.993,
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Si vaciamos el lago de Maracaibo y lo llenamos solo con el río Orinoco, ¿cuánto tardaría?",
+   "words": [
+    {
+     "text": "Si",
+     "startMs": 0.0,
+     "endMs": 240.0,
+     "globalStartMs": 0.0,
+     "globalEndMs": 240.0
+    },
+    {
+     "text": "vaciamos",
+     "startMs": 240.0,
+     "endMs": 680.0,
+     "globalStartMs": 240.0,
+     "globalEndMs": 680.0
+    },
+    {
+     "text": "el",
+     "startMs": 680.0,
+     "endMs": 880.0,
+     "globalStartMs": 680.0,
+     "globalEndMs": 880.0
+    },
+    {
+     "text": "lago",
+     "startMs": 880.0,
+     "endMs": 980.0,
+     "globalStartMs": 880.0,
+     "globalEndMs": 980.0
+    },
+    {
+     "text": "de",
+     "startMs": 980.0,
+     "endMs": 1180.0,
+     "globalStartMs": 980.0,
+     "globalEndMs": 1180.0
+    },
+    {
+     "text": "Maracaibo",
+     "startMs": 1180.0,
+     "endMs": 1600.0,
+     "globalStartMs": 1180.0,
+     "globalEndMs": 1600.0
+    },
+    {
+     "text": "y",
+     "startMs": 1600.0,
+     "endMs": 1780.0,
+     "globalStartMs": 1600.0,
+     "globalEndMs": 1780.0
+    },
+    {
+     "text": "lo",
+     "startMs": 1780.0,
+     "endMs": 1940.0,
+     "globalStartMs": 1780.0,
+     "globalEndMs": 1940.0
+    },
+    {
+     "text": "llenamos",
+     "startMs": 1940.0,
+     "endMs": 2240.0,
+     "globalStartMs": 1940.0,
+     "globalEndMs": 2240.0
+    },
+    {
+     "text": "solo",
+     "startMs": 2240.0,
+     "endMs": 2460.0,
+     "globalStartMs": 2240.0,
+     "globalEndMs": 2460.0
+    },
+    {
+     "text": "con",
+     "startMs": 2460.0,
+     "endMs": 2680.0,
+     "globalStartMs": 2460.0,
+     "globalEndMs": 2680.0
+    },
+    {
+     "text": "el",
+     "startMs": 2680.0,
+     "endMs": 2840.0,
+     "globalStartMs": 2680.0,
+     "globalEndMs": 2840.0
+    },
+    {
+     "text": "río",
+     "startMs": 2840.0,
+     "endMs": 3040.0,
+     "globalStartMs": 2840.0,
+     "globalEndMs": 3040.0
+    },
+    {
+     "text": "Orinoco,",
+     "startMs": 3040.0,
+     "endMs": 3600.0,
+     "globalStartMs": 3040.0,
+     "globalEndMs": 3600.0
+    },
+    {
+     "text": "¿cuánto",
+     "startMs": 3760.0,
+     "endMs": 4020.0,
+     "globalStartMs": 3760.0,
+     "globalEndMs": 4020.0
+    },
+    {
+     "text": "tardaría?",
+     "startMs": 4020.0,
+     "endMs": 4500.0,
+     "globalStartMs": 4020.0,
+     "globalEndMs": 4500.0
+    }
+   ],
+   "startSec": 0.0,
+   "endSec": 4.78,
+   "durationSec": 4.78
+  },
+  {
+   "id": "lake_volume",
+   "text": "Es el lago más grande de Venezuela: trece mil quinientos doce kilómetros cuadrados y doscientos ochenta kilómetros cúbicos de agua. Son doscientos ochenta mil millones de metros cúbicos.",
+   "words": [
+    {
+     "text": "Es",
+     "startMs": 4900.0,
+     "endMs": 5260.0,
+     "globalStartMs": 4900.0,
+     "globalEndMs": 5260.0
+    },
+    {
+     "text": "el",
+     "startMs": 5260.0,
+     "endMs": 5400.0,
+     "globalStartMs": 5260.0,
+     "globalEndMs": 5400.0
+    },
+    {
+     "text": "lago",
+     "startMs": 5400.0,
+     "endMs": 5560.0,
+     "globalStartMs": 5400.0,
+     "globalEndMs": 5560.0
+    },
+    {
+     "text": "más",
+     "startMs": 5560.0,
+     "endMs": 5840.0,
+     "globalStartMs": 5560.0,
+     "globalEndMs": 5840.0
+    },
+    {
+     "text": "grande",
+     "startMs": 5840.0,
+     "endMs": 6000.0,
+     "globalStartMs": 5840.0,
+     "globalEndMs": 6000.0
+    },
+    {
+     "text": "de",
+     "startMs": 6000.0,
+     "endMs": 6240.0,
+     "globalStartMs": 6000.0,
+     "globalEndMs": 6240.0
+    },
+    {
+     "text": "Venezuela:",
+     "startMs": 6240.0,
+     "endMs": 6640.0,
+     "globalStartMs": 6240.0,
+     "globalEndMs": 6640.0
+    },
+    {
+     "text": "trece",
+     "startMs": 7180.0,
+     "endMs": 7270.0,
+     "globalStartMs": 7180.0,
+     "globalEndMs": 7270.0
+    },
+    {
+     "text": "mil",
+     "startMs": 7270.0,
+     "endMs": 7360.0,
+     "globalStartMs": 7270.0,
+     "globalEndMs": 7360.0
+    },
+    {
+     "text": "quinientos",
+     "startMs": 7360.0,
+     "endMs": 7760.0,
+     "globalStartMs": 7360.0,
+     "globalEndMs": 7760.0
+    },
+    {
+     "text": "doce",
+     "startMs": 7760.0,
+     "endMs": 8160.0,
+     "globalStartMs": 7760.0,
+     "globalEndMs": 8160.0
+    },
+    {
+     "text": "kilómetros",
+     "startMs": 8160.0,
+     "endMs": 8960.0,
+     "globalStartMs": 8160.0,
+     "globalEndMs": 8960.0
+    },
+    {
+     "text": "cuadrados",
+     "startMs": 8960.0,
+     "endMs": 8960.0,
+     "globalStartMs": 8960.0,
+     "globalEndMs": 8960.0
+    },
+    {
+     "text": "y",
+     "startMs": 8960.0,
+     "endMs": 9240.0,
+     "globalStartMs": 8960.0,
+     "globalEndMs": 9240.0
+    },
+    {
+     "text": "doscientos",
+     "startMs": 9240.0,
+     "endMs": 9540.0,
+     "globalStartMs": 9240.0,
+     "globalEndMs": 9540.0
+    },
+    {
+     "text": "ochenta",
+     "startMs": 9540.0,
+     "endMs": 9840.0,
+     "globalStartMs": 9540.0,
+     "globalEndMs": 9840.0
+    },
+    {
+     "text": "kilómetros",
+     "startMs": 9840.0,
+     "endMs": 10660.0,
+     "globalStartMs": 9840.0,
+     "globalEndMs": 10660.0
+    },
+    {
+     "text": "cúbicos",
+     "startMs": 10660.0,
+     "endMs": 10660.0,
+     "globalStartMs": 10660.0,
+     "globalEndMs": 10660.0
+    },
+    {
+     "text": "de",
+     "startMs": 10660.0,
+     "endMs": 10940.0,
+     "globalStartMs": 10660.0,
+     "globalEndMs": 10940.0
+    },
+    {
+     "text": "agua.",
+     "startMs": 10940.0,
+     "endMs": 11240.0,
+     "globalStartMs": 10940.0,
+     "globalEndMs": 11240.0
+    },
+    {
+     "text": "Son",
+     "startMs": 11820.0,
+     "endMs": 12120.0,
+     "globalStartMs": 11820.0,
+     "globalEndMs": 12120.0
+    },
+    {
+     "text": "doscientos",
+     "startMs": 12120.0,
+     "endMs": 12470.0,
+     "globalStartMs": 12120.0,
+     "globalEndMs": 12470.0
+    },
+    {
+     "text": "ochenta",
+     "startMs": 12470.0,
+     "endMs": 12820.0,
+     "globalStartMs": 12470.0,
+     "globalEndMs": 12820.0
+    },
+    {
+     "text": "mil",
+     "startMs": 12820.0,
+     "endMs": 13040.0,
+     "globalStartMs": 12820.0,
+     "globalEndMs": 13040.0
+    },
+    {
+     "text": "millones",
+     "startMs": 13040.0,
+     "endMs": 13380.0,
+     "globalStartMs": 13040.0,
+     "globalEndMs": 13380.0
+    },
+    {
+     "text": "de",
+     "startMs": 13380.0,
+     "endMs": 13600.0,
+     "globalStartMs": 13380.0,
+     "globalEndMs": 13600.0
+    },
+    {
+     "text": "metros",
+     "startMs": 13600.0,
+     "endMs": 13820.0,
+     "globalStartMs": 13600.0,
+     "globalEndMs": 13820.0
+    },
+    {
+     "text": "cúbicos.",
+     "startMs": 13820.0,
+     "endMs": 14480.0,
+     "globalStartMs": 13820.0,
+     "globalEndMs": 14480.0
+    }
+   ],
+   "startSec": 4.78,
+   "endSec": 14.96,
+   "durationSec": 10.18
+  },
+  {
+   "id": "orinoco_flow",
+   "text": "Ahora mira el Orinoco. Descarga en promedio treinta y nueve mil metros cúbicos cada segundo: tres coma treinta y siete kilómetros cúbicos en un solo día.",
+   "words": [
+    {
+     "text": "Ahora",
+     "startMs": 15080.0,
+     "endMs": 15400.0,
+     "globalStartMs": 15080.0,
+     "globalEndMs": 15400.0
+    },
+    {
+     "text": "mira",
+     "startMs": 15400.0,
+     "endMs": 15580.0,
+     "globalStartMs": 15400.0,
+     "globalEndMs": 15580.0
+    },
+    {
+     "text": "el",
+     "startMs": 15580.0,
+     "endMs": 15740.0,
+     "globalStartMs": 15580.0,
+     "globalEndMs": 15740.0
+    },
+    {
+     "text": "Orinoco.",
+     "startMs": 15740.0,
+     "endMs": 16260.0,
+     "globalStartMs": 15740.0,
+     "globalEndMs": 16260.0
+    },
+    {
+     "text": "Descarga",
+     "startMs": 16540.0,
+     "endMs": 16940.0,
+     "globalStartMs": 16540.0,
+     "globalEndMs": 16940.0
+    },
+    {
+     "text": "en",
+     "startMs": 16940.0,
+     "endMs": 17120.0,
+     "globalStartMs": 16940.0,
+     "globalEndMs": 17120.0
+    },
+    {
+     "text": "promedio",
+     "startMs": 17120.0,
+     "endMs": 17440.0,
+     "globalStartMs": 17120.0,
+     "globalEndMs": 17440.0
+    },
+    {
+     "text": "treinta",
+     "startMs": 17440.0,
+     "endMs": 17586.7,
+     "globalStartMs": 17440.0,
+     "globalEndMs": 17586.7
+    },
+    {
+     "text": "y",
+     "startMs": 17586.7,
+     "endMs": 17733.3,
+     "globalStartMs": 17586.7,
+     "globalEndMs": 17733.3
+    },
+    {
+     "text": "nueve",
+     "startMs": 17733.3,
+     "endMs": 17880.0,
+     "globalStartMs": 17733.3,
+     "globalEndMs": 17880.0
+    },
+    {
+     "text": "mil",
+     "startMs": 17880.0,
+     "endMs": 18120.0,
+     "globalStartMs": 17880.0,
+     "globalEndMs": 18120.0
+    },
+    {
+     "text": "metros",
+     "startMs": 18120.0,
+     "endMs": 18480.0,
+     "globalStartMs": 18120.0,
+     "globalEndMs": 18480.0
+    },
+    {
+     "text": "cúbicos",
+     "startMs": 18480.0,
+     "endMs": 18860.0,
+     "globalStartMs": 18480.0,
+     "globalEndMs": 18860.0
+    },
+    {
+     "text": "cada",
+     "startMs": 18860.0,
+     "endMs": 19120.0,
+     "globalStartMs": 18860.0,
+     "globalEndMs": 19120.0
+    },
+    {
+     "text": "segundo:",
+     "startMs": 19120.0,
+     "endMs": 19560.0,
+     "globalStartMs": 19120.0,
+     "globalEndMs": 19560.0
+    },
+    {
+     "text": "tres",
+     "startMs": 20040.0,
+     "endMs": 20140.0,
+     "globalStartMs": 20040.0,
+     "globalEndMs": 20140.0
+    },
+    {
+     "text": "coma",
+     "startMs": 20140.0,
+     "endMs": 20240.0,
+     "globalStartMs": 20140.0,
+     "globalEndMs": 20240.0
+    },
+    {
+     "text": "treinta",
+     "startMs": 20240.0,
+     "endMs": 20506.7,
+     "globalStartMs": 20240.0,
+     "globalEndMs": 20506.7
+    },
+    {
+     "text": "y",
+     "startMs": 20506.7,
+     "endMs": 20773.3,
+     "globalStartMs": 20506.7,
+     "globalEndMs": 20773.3
+    },
+    {
+     "text": "siete",
+     "startMs": 20773.3,
+     "endMs": 21040.0,
+     "globalStartMs": 20773.3,
+     "globalEndMs": 21040.0
+    },
+    {
+     "text": "kilómetros",
+     "startMs": 21040.0,
+     "endMs": 21780.0,
+     "globalStartMs": 21040.0,
+     "globalEndMs": 21780.0
+    },
+    {
+     "text": "cúbicos",
+     "startMs": 21780.0,
+     "endMs": 21780.0,
+     "globalStartMs": 21780.0,
+     "globalEndMs": 21780.0
+    },
+    {
+     "text": "en",
+     "startMs": 21780.0,
+     "endMs": 22020.0,
+     "globalStartMs": 21780.0,
+     "globalEndMs": 22020.0
+    },
+    {
+     "text": "un",
+     "startMs": 22020.0,
+     "endMs": 22180.0,
+     "globalStartMs": 22020.0,
+     "globalEndMs": 22180.0
+    },
+    {
+     "text": "solo",
+     "startMs": 22180.0,
+     "endMs": 22360.0,
+     "globalStartMs": 22180.0,
+     "globalEndMs": 22360.0
+    },
+    {
+     "text": "día.",
+     "startMs": 22360.0,
+     "endMs": 22620.0,
+     "globalStartMs": 22360.0,
+     "globalEndMs": 22620.0
+    }
+   ],
+   "startSec": 14.96,
+   "endSec": 23.34,
+   "durationSec": 8.38
+  },
+  {
+   "id": "lake_fill",
+   "text": "Si desviamos todo ese caudal hacia el lago vacío, doscientos ochenta entre tres coma treinta y siete da ochenta y tres días. Menos de tres meses.",
+   "words": [
+    {
+     "text": "Si",
+     "startMs": 23460.0,
+     "endMs": 23600.0,
+     "globalStartMs": 23460.0,
+     "globalEndMs": 23600.0
+    },
+    {
+     "text": "desviamos",
+     "startMs": 23600.0,
+     "endMs": 24160.0,
+     "globalStartMs": 23600.0,
+     "globalEndMs": 24160.0
+    },
+    {
+     "text": "todo",
+     "startMs": 24160.0,
+     "endMs": 24440.0,
+     "globalStartMs": 24160.0,
+     "globalEndMs": 24440.0
+    },
+    {
+     "text": "ese",
+     "startMs": 24440.0,
+     "endMs": 24700.0,
+     "globalStartMs": 24440.0,
+     "globalEndMs": 24700.0
+    },
+    {
+     "text": "caudal",
+     "startMs": 24700.0,
+     "endMs": 25080.0,
+     "globalStartMs": 24700.0,
+     "globalEndMs": 25080.0
+    },
+    {
+     "text": "hacia",
+     "startMs": 25080.0,
+     "endMs": 25260.0,
+     "globalStartMs": 25080.0,
+     "globalEndMs": 25260.0
+    },
+    {
+     "text": "el",
+     "startMs": 25260.0,
+     "endMs": 25460.0,
+     "globalStartMs": 25260.0,
+     "globalEndMs": 25460.0
+    },
+    {
+     "text": "lago",
+     "startMs": 25460.0,
+     "endMs": 25740.0,
+     "globalStartMs": 25460.0,
+     "globalEndMs": 25740.0
+    },
+    {
+     "text": "vacío,",
+     "startMs": 25740.0,
+     "endMs": 26360.0,
+     "globalStartMs": 25740.0,
+     "globalEndMs": 26360.0
+    },
+    {
+     "text": "doscientos",
+     "startMs": 26360.0,
+     "endMs": 26620.0,
+     "globalStartMs": 26360.0,
+     "globalEndMs": 26620.0
+    },
+    {
+     "text": "ochenta",
+     "startMs": 26620.0,
+     "endMs": 26880.0,
+     "globalStartMs": 26620.0,
+     "globalEndMs": 26880.0
+    },
+    {
+     "text": "entre",
+     "startMs": 26880.0,
+     "endMs": 27400.0,
+     "globalStartMs": 26880.0,
+     "globalEndMs": 27400.0
+    },
+    {
+     "text": "tres",
+     "startMs": 27400.0,
+     "endMs": 27610.0,
+     "globalStartMs": 27400.0,
+     "globalEndMs": 27610.0
+    },
+    {
+     "text": "coma",
+     "startMs": 27610.0,
+     "endMs": 27820.0,
+     "globalStartMs": 27610.0,
+     "globalEndMs": 27820.0
+    },
+    {
+     "text": "treinta",
+     "startMs": 27820.0,
+     "endMs": 28100.0,
+     "globalStartMs": 27820.0,
+     "globalEndMs": 28100.0
+    },
+    {
+     "text": "y",
+     "startMs": 28100.0,
+     "endMs": 28380.0,
+     "globalStartMs": 28100.0,
+     "globalEndMs": 28380.0
+    },
+    {
+     "text": "siete",
+     "startMs": 28380.0,
+     "endMs": 28660.0,
+     "globalStartMs": 28380.0,
+     "globalEndMs": 28660.0
+    },
+    {
+     "text": "da",
+     "startMs": 28660.0,
+     "endMs": 28920.0,
+     "globalStartMs": 28660.0,
+     "globalEndMs": 28920.0
+    },
+    {
+     "text": "ochenta",
+     "startMs": 28920.0,
+     "endMs": 29100.0,
+     "globalStartMs": 28920.0,
+     "globalEndMs": 29100.0
+    },
+    {
+     "text": "y",
+     "startMs": 29100.0,
+     "endMs": 29280.0,
+     "globalStartMs": 29100.0,
+     "globalEndMs": 29280.0
+    },
+    {
+     "text": "tres",
+     "startMs": 29280.0,
+     "endMs": 29460.0,
+     "globalStartMs": 29280.0,
+     "globalEndMs": 29460.0
+    },
+    {
+     "text": "días.",
+     "startMs": 29460.0,
+     "endMs": 30020.0,
+     "globalStartMs": 29460.0,
+     "globalEndMs": 30020.0
+    },
+    {
+     "text": "Menos",
+     "startMs": 30240.0,
+     "endMs": 30500.0,
+     "globalStartMs": 30240.0,
+     "globalEndMs": 30500.0
+    },
+    {
+     "text": "de",
+     "startMs": 30500.0,
+     "endMs": 30660.0,
+     "globalStartMs": 30500.0,
+     "globalEndMs": 30660.0
+    },
+    {
+     "text": "tres",
+     "startMs": 30660.0,
+     "endMs": 30780.0,
+     "globalStartMs": 30660.0,
+     "globalEndMs": 30780.0
+    },
+    {
+     "text": "meses.",
+     "startMs": 30780.0,
+     "endMs": 31080.0,
+     "globalStartMs": 30780.0,
+     "globalEndMs": 31080.0
+    }
+   ],
+   "startSec": 23.34,
+   "endSec": 31.8,
+   "durationSec": 8.46
+  },
+  {
+   "id": "rain_range",
+   "text": "Pero el río cambia con las lluvias. En su máximo de ochenta y cinco mil, serían treinta y ocho días. En su mínimo de ocho mil, cuatrocientos cinco días. Bajo el supuesto de caudal constante, sin evaporación ni salida al mar.",
+   "words": [
+    {
+     "text": "Pero",
+     "startMs": 31920.0,
+     "endMs": 32080.0,
+     "globalStartMs": 31920.0,
+     "globalEndMs": 32080.0
+    },
+    {
+     "text": "el",
+     "startMs": 32080.0,
+     "endMs": 32240.0,
+     "globalStartMs": 32080.0,
+     "globalEndMs": 32240.0
+    },
+    {
+     "text": "río",
+     "startMs": 32240.0,
+     "endMs": 32440.0,
+     "globalStartMs": 32240.0,
+     "globalEndMs": 32440.0
+    },
+    {
+     "text": "cambia",
+     "startMs": 32440.0,
+     "endMs": 32760.0,
+     "globalStartMs": 32440.0,
+     "globalEndMs": 32760.0
+    },
+    {
+     "text": "con",
+     "startMs": 32760.0,
+     "endMs": 32960.0,
+     "globalStartMs": 32760.0,
+     "globalEndMs": 32960.0
+    },
+    {
+     "text": "las",
+     "startMs": 32960.0,
+     "endMs": 33100.0,
+     "globalStartMs": 32960.0,
+     "globalEndMs": 33100.0
+    },
+    {
+     "text": "lluvias.",
+     "startMs": 33100.0,
+     "endMs": 33520.0,
+     "globalStartMs": 33100.0,
+     "globalEndMs": 33520.0
+    },
+    {
+     "text": "En",
+     "startMs": 33680.0,
+     "endMs": 33740.0,
+     "globalStartMs": 33680.0,
+     "globalEndMs": 33740.0
+    },
+    {
+     "text": "su",
+     "startMs": 33740.0,
+     "endMs": 33860.0,
+     "globalStartMs": 33740.0,
+     "globalEndMs": 33860.0
+    },
+    {
+     "text": "máximo",
+     "startMs": 33860.0,
+     "endMs": 34200.0,
+     "globalStartMs": 33860.0,
+     "globalEndMs": 34200.0
+    },
+    {
+     "text": "de",
+     "startMs": 34200.0,
+     "endMs": 34360.0,
+     "globalStartMs": 34200.0,
+     "globalEndMs": 34360.0
+    },
+    {
+     "text": "ochenta",
+     "startMs": 34360.0,
+     "endMs": 34506.7,
+     "globalStartMs": 34360.0,
+     "globalEndMs": 34506.7
+    },
+    {
+     "text": "y",
+     "startMs": 34506.7,
+     "endMs": 34653.3,
+     "globalStartMs": 34506.7,
+     "globalEndMs": 34653.3
+    },
+    {
+     "text": "cinco",
+     "startMs": 34653.3,
+     "endMs": 34800.0,
+     "globalStartMs": 34653.3,
+     "globalEndMs": 34800.0
+    },
+    {
+     "text": "mil,",
+     "startMs": 34800.0,
+     "endMs": 35420.0,
+     "globalStartMs": 34800.0,
+     "globalEndMs": 35420.0
+    },
+    {
+     "text": "serían",
+     "startMs": 35420.0,
+     "endMs": 35840.0,
+     "globalStartMs": 35420.0,
+     "globalEndMs": 35840.0
+    },
+    {
+     "text": "treinta",
+     "startMs": 35840.0,
+     "endMs": 36020.0,
+     "globalStartMs": 35840.0,
+     "globalEndMs": 36020.0
+    },
+    {
+     "text": "y",
+     "startMs": 36020.0,
+     "endMs": 36200.0,
+     "globalStartMs": 36020.0,
+     "globalEndMs": 36200.0
+    },
+    {
+     "text": "ocho",
+     "startMs": 36200.0,
+     "endMs": 36380.0,
+     "globalStartMs": 36200.0,
+     "globalEndMs": 36380.0
+    },
+    {
+     "text": "días.",
+     "startMs": 36380.0,
+     "endMs": 36940.0,
+     "globalStartMs": 36380.0,
+     "globalEndMs": 36940.0
+    },
+    {
+     "text": "En",
+     "startMs": 37480.0,
+     "endMs": 37580.0,
+     "globalStartMs": 37480.0,
+     "globalEndMs": 37580.0
+    },
+    {
+     "text": "su",
+     "startMs": 37580.0,
+     "endMs": 37720.0,
+     "globalStartMs": 37580.0,
+     "globalEndMs": 37720.0
+    },
+    {
+     "text": "mínimo",
+     "startMs": 37720.0,
+     "endMs": 38000.0,
+     "globalStartMs": 37720.0,
+     "globalEndMs": 38000.0
+    },
+    {
+     "text": "de",
+     "startMs": 38000.0,
+     "endMs": 38220.0,
+     "globalStartMs": 38000.0,
+     "globalEndMs": 38220.0
+    },
+    {
+     "text": "ocho",
+     "startMs": 38220.0,
+     "endMs": 38350.0,
+     "globalStartMs": 38220.0,
+     "globalEndMs": 38350.0
+    },
+    {
+     "text": "mil,",
+     "startMs": 38350.0,
+     "endMs": 38480.0,
+     "globalStartMs": 38350.0,
+     "globalEndMs": 38480.0
+    },
+    {
+     "text": "cuatrocientos",
+     "startMs": 38480.0,
+     "endMs": 39210.0,
+     "globalStartMs": 38480.0,
+     "globalEndMs": 39210.0
+    },
+    {
+     "text": "cinco",
+     "startMs": 39210.0,
+     "endMs": 39940.0,
+     "globalStartMs": 39210.0,
+     "globalEndMs": 39940.0
+    },
+    {
+     "text": "días.",
+     "startMs": 39940.0,
+     "endMs": 40340.0,
+     "globalStartMs": 39940.0,
+     "globalEndMs": 40340.0
+    },
+    {
+     "text": "Bajo",
+     "startMs": 40920.0,
+     "endMs": 41100.0,
+     "globalStartMs": 40920.0,
+     "globalEndMs": 41100.0
+    },
+    {
+     "text": "el",
+     "startMs": 41100.0,
+     "endMs": 41280.0,
+     "globalStartMs": 41100.0,
+     "globalEndMs": 41280.0
+    },
+    {
+     "text": "supuesto",
+     "startMs": 41280.0,
+     "endMs": 41600.0,
+     "globalStartMs": 41280.0,
+     "globalEndMs": 41600.0
+    },
+    {
+     "text": "de",
+     "startMs": 41600.0,
+     "endMs": 41840.0,
+     "globalStartMs": 41600.0,
+     "globalEndMs": 41840.0
+    },
+    {
+     "text": "caudal",
+     "startMs": 41840.0,
+     "endMs": 42240.0,
+     "globalStartMs": 41840.0,
+     "globalEndMs": 42240.0
+    },
+    {
+     "text": "constante,",
+     "startMs": 42240.0,
+     "endMs": 42660.0,
+     "globalStartMs": 42240.0,
+     "globalEndMs": 42660.0
+    },
+    {
+     "text": "sin",
+     "startMs": 42960.0,
+     "endMs": 43140.0,
+     "globalStartMs": 42960.0,
+     "globalEndMs": 43140.0
+    },
+    {
+     "text": "evaporación",
+     "startMs": 43140.0,
+     "endMs": 43800.0,
+     "globalStartMs": 43140.0,
+     "globalEndMs": 43800.0
+    },
+    {
+     "text": "ni",
+     "startMs": 43800.0,
+     "endMs": 44000.0,
+     "globalStartMs": 43800.0,
+     "globalEndMs": 44000.0
+    },
+    {
+     "text": "salida",
+     "startMs": 44000.0,
+     "endMs": 44300.0,
+     "globalStartMs": 44000.0,
+     "globalEndMs": 44300.0
+    },
+    {
+     "text": "al",
+     "startMs": 44300.0,
+     "endMs": 44440.0,
+     "globalStartMs": 44300.0,
+     "globalEndMs": 44440.0
+    },
+    {
+     "text": "mar.",
+     "startMs": 44440.0,
+     "endMs": 44660.0,
+     "globalStartMs": 44440.0,
+     "globalEndMs": 44660.0
+    }
+   ],
+   "startSec": 31.8,
+   "endSec": 45.24,
+   "durationSec": 13.44
+  },
+  {
+   "id": "close",
+   "text": "El lago más grande de Venezuela cabe en menos de tres meses del Orinoco. Cuando ordenas los datos, la escala cambia.",
+   "words": [
+    {
+     "text": "El",
+     "startMs": 45360.0,
+     "endMs": 45440.0,
+     "globalStartMs": 45360.0,
+     "globalEndMs": 45440.0
+    },
+    {
+     "text": "lago",
+     "startMs": 45440.0,
+     "endMs": 45620.0,
+     "globalStartMs": 45440.0,
+     "globalEndMs": 45620.0
+    },
+    {
+     "text": "más",
+     "startMs": 45620.0,
+     "endMs": 45860.0,
+     "globalStartMs": 45620.0,
+     "globalEndMs": 45860.0
+    },
+    {
+     "text": "grande",
+     "startMs": 45860.0,
+     "endMs": 46080.0,
+     "globalStartMs": 45860.0,
+     "globalEndMs": 46080.0
+    },
+    {
+     "text": "de",
+     "startMs": 46080.0,
+     "endMs": 46300.0,
+     "globalStartMs": 46080.0,
+     "globalEndMs": 46300.0
+    },
+    {
+     "text": "Venezuela",
+     "startMs": 46300.0,
+     "endMs": 46640.0,
+     "globalStartMs": 46300.0,
+     "globalEndMs": 46640.0
+    },
+    {
+     "text": "cabe",
+     "startMs": 46640.0,
+     "endMs": 46940.0,
+     "globalStartMs": 46640.0,
+     "globalEndMs": 46940.0
+    },
+    {
+     "text": "en",
+     "startMs": 46940.0,
+     "endMs": 47180.0,
+     "globalStartMs": 46940.0,
+     "globalEndMs": 47180.0
+    },
+    {
+     "text": "menos",
+     "startMs": 47180.0,
+     "endMs": 47360.0,
+     "globalStartMs": 47180.0,
+     "globalEndMs": 47360.0
+    },
+    {
+     "text": "de",
+     "startMs": 47360.0,
+     "endMs": 47540.0,
+     "globalStartMs": 47360.0,
+     "globalEndMs": 47540.0
+    },
+    {
+     "text": "tres",
+     "startMs": 47540.0,
+     "endMs": 47680.0,
+     "globalStartMs": 47540.0,
+     "globalEndMs": 47680.0
+    },
+    {
+     "text": "meses",
+     "startMs": 47680.0,
+     "endMs": 47920.0,
+     "globalStartMs": 47680.0,
+     "globalEndMs": 47920.0
+    },
+    {
+     "text": "del",
+     "startMs": 47920.0,
+     "endMs": 48120.0,
+     "globalStartMs": 47920.0,
+     "globalEndMs": 48120.0
+    },
+    {
+     "text": "Orinoco.",
+     "startMs": 48120.0,
+     "endMs": 48640.0,
+     "globalStartMs": 48120.0,
+     "globalEndMs": 48640.0
+    },
+    {
+     "text": "Cuando",
+     "startMs": 49380.0,
+     "endMs": 49600.0,
+     "globalStartMs": 49380.0,
+     "globalEndMs": 49600.0
+    },
+    {
+     "text": "ordenas",
+     "startMs": 49600.0,
+     "endMs": 50100.0,
+     "globalStartMs": 49600.0,
+     "globalEndMs": 50100.0
+    },
+    {
+     "text": "los",
+     "startMs": 50100.0,
+     "endMs": 50340.0,
+     "globalStartMs": 50100.0,
+     "globalEndMs": 50340.0
+    },
+    {
+     "text": "datos,",
+     "startMs": 50340.0,
+     "endMs": 50620.0,
+     "globalStartMs": 50340.0,
+     "globalEndMs": 50620.0
+    },
+    {
+     "text": "la",
+     "startMs": 51060.0,
+     "endMs": 51180.0,
+     "globalStartMs": 51060.0,
+     "globalEndMs": 51180.0
+    },
+    {
+     "text": "escala",
+     "startMs": 51180.0,
+     "endMs": 51440.0,
+     "globalStartMs": 51180.0,
+     "globalEndMs": 51440.0
+    },
+    {
+     "text": "cambia.",
+     "startMs": 51440.0,
+     "endMs": 51880.0,
+     "globalStartMs": 51440.0,
+     "globalEndMs": 51880.0
+    }
+   ],
+   "startSec": 45.24,
+   "endSec": 52.993,
+   "durationSec": 6.953
+  }
+ ]
+}
